@@ -2,22 +2,21 @@
 
 This file provides guidance for AI assistants (Claude and others) working in this repository.
 
-**Last Updated:** 2026-02-26
+**Last Updated:** 2026-02-26 (scoreboard app added)
 **Repository:** `huntingnet1000/takashi`
 
 ---
 
 ## Repository Status
 
-This repository is currently **empty** — no application code, dependencies, or configuration files exist yet. Only this CLAUDE.md exists as the initial commit.
+A single-page scoreboard web application. No build step or server required — open `index.html` directly in a browser.
 
 **Current structure:**
 ```
 takashi/
-└── CLAUDE.md   ← only file; added in the first commit
+├── CLAUDE.md    ← this file
+└── index.html   ← entire app (HTML + CSS + JS, no dependencies)
 ```
-
-When a stack is chosen, update the [Project Setup](#project-setup) section below and remove this notice.
 
 ---
 
@@ -66,30 +65,22 @@ Never push directly to `main` / `master` without explicit permission.
 
 ## Project Setup
 
-> **TODO:** Fill in this section once a stack is chosen.
-
-When a stack is chosen, document here:
+**Stack:** Vanilla HTML / CSS / JavaScript — no framework, no build tool, no package manager.
 
 ```bash
-# Install dependencies
-<package-manager> install
-
-# Run development server
-<start-command>
-
-# Run tests
-<test-command>
-
-# Lint and format
-<lint-command>
+# Open the app in a browser (no server needed)
+open index.html         # macOS
+xdg-open index.html     # Linux
+start index.html        # Windows
 ```
 
-Document:
-- Language and runtime version
-- Package manager and install command
-- How to start the development server
-- How to run the test suite
-- How to run the linter/formatter
+Or serve with any static server:
+```bash
+npx serve .
+# → http://localhost:3000
+```
+
+No test suite or linter is configured yet.
 
 ---
 
